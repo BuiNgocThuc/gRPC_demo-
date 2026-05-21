@@ -1,0 +1,25 @@
+syntax = "proto3";
+
+package com.banking.account;
+
+option java_multiple_files = true;
+option java_package = "com.example.banking.grpc";
+
+service AccountService {
+  // Hàm lấy thông tin tài khoản bằng Số tài khoản
+  rpc GetAccountByNumber (AccountRequest) returns (AccountResponse);
+}
+
+
+message AccountRequest {
+  string account_number = 1;
+}
+
+
+message AccountResponse {
+  string account_number = 1;
+  string account_holder = 2;
+  string balance = 3;
+  string currency = 4;
+  string status = 5;
+}

@@ -1,0 +1,5 @@
+GRPC 127.0.0.1:8586/com.banking.account.AccountService/GetAccountByNumber
+
+{
+  "account_number": "1903005"
+}
